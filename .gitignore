@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+*.egg-info/
+
+# Local env vars
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Conda (optional - usually env is outside repo, but safe)
+*.conda
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Course-provided instructions
+Project Instructions.pdf
